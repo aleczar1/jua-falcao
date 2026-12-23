@@ -24,13 +24,13 @@
   form.addEventListener('submit', e => { e.preventDefault(); atualizar(); enviar.click(); });
   atualizar();
 
-  // A faixa "Próximo show" some sozinha depois da data em data-fim.
   // Cada tipo de festa leva ao pedido já com o tipo escolhido.
   document.querySelectorAll('#festas a').forEach(a => a.addEventListener('click', () => {
     document.getElementById('tipo').value = a.textContent;
     form.dispatchEvent(new Event('input'));
   }));
 
+  // A faixa "Próximo show" some sozinha depois da data em data-fim.
   const proximo = document.getElementById('proximo');
   if (Date.now() > Date.parse(proximo.dataset.fim)) proximo.hidden = true;
 

@@ -10,6 +10,8 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 ## Layouts em teste
 
 - `index.html`: layout 1, carnaval de dia, com trio elétrico.
+- `layout-1a/`: variação A do layout 1, com letra de pincel (Knewave) e fitinhas.
+- `layout-1b/`: variação B do layout 1, com letra redonda (Rammetto One) e abadás.
 - `layout-2/`: layout 2, show à noite. Usa as mesmas fotos e fontes da raiz.
 - `layout-3/`: layout 3, pôr do sol na praia de rio. Usa as mesmas fotos e fontes da raiz.
 
@@ -29,6 +31,10 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 - Azul-marinho `#000066` e prata cromado, tirados dos logos oficiais.
 - Fundo escuro: `logo.webp` e `jf.webp`. Fundo claro: `logo-azul.webp` e `jf-azul.webp`. `jf-branco.webp` serve de marca-d'água. `logo-branco.webp` teve o til clareado para aparecer em fundo colorido.
 - Fotos `juarez-*.webp`: recortes das fotos de estúdio enviadas.
+
+## Trio elétrico
+
+`img/trio-*.webp` são renders 3D feitos com three.js. Para mudar cores ou peças, sirva `trio-3d/` junto com `img/` e o pacote `three`, abra `t.html?v=a` (ou `b`) e exporte `foto('t')` (trio) e `foto('f')` (grade da frente). `window.dados` traz a posição do telão usada em `.tela`.
 
 ## Referências de layout
 
