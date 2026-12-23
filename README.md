@@ -7,6 +7,11 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 - Próximo show: edite a faixa `#proximo` em `index.html`. Ela some sozinha depois da data em `data-fim`.
 - Domínio: ao definir, coloque o endereço completo em `og:image` para a imagem aparecer nos compartilhamentos.
 
+## Layouts em teste
+
+- `index.html`: layout 1, carnaval de dia, com trio elétrico.
+- `layout-2/`: layout 2, show à noite. Usa as mesmas fotos e fontes da raiz.
+
 ## Fontes dos textos
 
 - Biografia e plays: https://www.palcomp3.com.br/juarezfalcao/
