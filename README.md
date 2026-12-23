@@ -11,6 +11,7 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 
 - `index.html`: layout 1, carnaval de dia, com trio elétrico.
 - `layout-2/`: layout 2, show à noite. Usa as mesmas fotos e fontes da raiz.
+- `layout-3/`: layout 3, pôr do sol na praia de rio. Usa as mesmas fotos e fontes da raiz.
 
 ## Fontes dos textos
 
