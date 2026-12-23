@@ -36,9 +36,8 @@
     if (a === item) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
   });
   const tocar = item => {
-    const { youtube, lista } = item.dataset;
     const video = document.createElement('iframe');
-    video.src = 'https://www.youtube-nocookie.com/embed/' + (lista ? `videoseries?list=${lista}&` : `${youtube}?`) + 'autoplay=1&rel=0&playsinline=1';
+    video.src = `https://www.youtube-nocookie.com/embed/${item.dataset.youtube}?autoplay=1&rel=0&playsinline=1`;
     video.title = item.querySelector('b').textContent;
     video.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     video.allowFullscreen = true;
@@ -54,6 +53,9 @@
     a.target = '_blank';
     a.rel = 'noopener';
     a.innerHTML = '<svg viewBox="0 0 96 96" aria-hidden="true"><path fill="#ffc21a" d="M14 0h82L82 96H0z"/><path fill="#141012" d="M36 26v44l36-22z"/></svg><b></b><span>Assistir</span>';
+    const foto = item.querySelector('img').cloneNode();
+    foto.loading = 'eager';
+    a.prepend(foto);
     a.querySelector('b').textContent = item.querySelector('b').textContent;
     a.addEventListener('click', e => { e.preventDefault(); tocar(item); });
     tela.replaceChildren(a);

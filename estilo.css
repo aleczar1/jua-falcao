@@ -72,7 +72,10 @@ section{padding:clamp(56px,7vw,104px) var(--lado)}
 .caixas i{background:radial-gradient(circle closest-side,#5b5157 0 24%,#141012 25% 30%,#3a3236 31% 78%,#8b8187 79% 88%,transparent 89%) #141012}
 .tela{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
 .tela iframe,.tela .capa{position:absolute;inset:0;width:100%;height:100%;border:0}
-.capa{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:4px;padding:clamp(14px,3vw,30px);color:var(--branco);text-decoration:none;background:linear-gradient(90deg,#020f18 30%,transparent 75%),url(img/juarez-retrato.webp) 100% 17%/62% auto no-repeat #020f18}
+.capa{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:4px;padding:clamp(14px,3vw,30px);color:var(--branco);text-decoration:none}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.capa::before{content:"";position:absolute;inset:35% 0 0;z-index:1;background:linear-gradient(transparent,#000d)}
+.capa>:not(img){position:relative;z-index:1}
 .capa b{font:italic 800 clamp(26px,4.2vw,52px)/1 Kanit,"Arial Black",sans-serif;max-width:9em}
 .capa svg{width:clamp(56px,9vw,96px);margin-bottom:auto;transition:transform .15s}
 .capa:hover svg{transform:scale(1.08)}
@@ -86,10 +89,12 @@ section{padding:clamp(56px,7vw,104px) var(--lado)}
 .rodas i:nth-child(2){margin-right:auto;margin-left:6px}
 .pista{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px;margin-inline:calc(var(--lado)*-1);padding:38px var(--lado) 34px;background:#2b2528;color:var(--branco)}
 .pista::before{content:"";position:absolute;inset:14px 0 auto;height:5px;background:repeating-linear-gradient(90deg,var(--sol) 0 54px,transparent 54px 96px)}
-.lista{list-style:none;display:flex;gap:12px;margin:0;padding:4px;overflow-x:auto;scroll-snap-type:x proximity;flex:0 1 auto}
-.lista li{flex:none;scroll-snap-align:start}
-.lista a{display:grid;min-width:190px;min-height:60px;padding:10px 18px;border:2px solid var(--branco);text-decoration:none;line-height:1.3}
-.lista a[aria-current]{background:var(--sol);border-color:var(--sol);color:var(--preto)}
+.lista{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px;margin:0;padding:0;width:100%}
+.lista a{display:grid;gap:2px;height:100%;align-content:start;padding-bottom:8px;text-decoration:none;line-height:1.3;border-bottom:5px solid transparent}
+.lista img{width:100%;aspect-ratio:16/9;object-fit:cover;margin-bottom:8px;outline:3px solid transparent}
+.lista a:hover b{text-decoration:underline;text-underline-offset:4px}
+.lista a[aria-current]{color:var(--sol)}
+.lista a[aria-current] img{outline-color:var(--sol)}
 .lista span{font-size:15px}
 .tocando .caixas i{animation:grave .48s ease-in-out infinite alternate}
 .tocando .caixas i:nth-child(2){animation-delay:.24s}
@@ -178,7 +183,10 @@ footer nav a{padding:10px 0;text-underline-offset:5px}
   .chassi img{width:120px}
   .rodas i{width:66px;height:66px}
   .rodas{height:52px}
-  .lista{flex:1 1 100%}
+  .pista{padding-inline:0}
+  .pista>.texto{margin-left:var(--lado)}
+  .lista{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--lado) 8px;scroll-padding-inline:var(--lado)}
+  .lista li{flex:0 0 min(64vw,280px);scroll-snap-align:start}
   .barra{position:fixed;inset:auto 0 0;z-index:5;display:flex;background:var(--preto);color:var(--branco);padding-bottom:env(safe-area-inset-bottom,0)}
   .barra a{flex:1;display:grid;place-items:center;min-height:54px;font-size:15px;font-weight:600;text-decoration:none}
   footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
