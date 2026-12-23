@@ -24,6 +24,7 @@
 <header class="topo">
   <a href="#inicio" class="logo"><img src="img/logo.webp" width="640" height="183" alt="Juarez Falcão"></a>
   <nav aria-label="Seções">
+    <a href="#videos">Vídeos</a>
     <a href="#show">O show</a>
     <a href="#agenda">Palcos</a>
     <a href="#historia">História</a>
@@ -34,12 +35,18 @@
 
 <main id="conteudo">
 <section class="hero" id="inicio">
+  <svg class="serpentina" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M-20 90c60-70 110 50 170-10s100-90 150-20 110 40 150-30 90-70 130-60"/>
+    <path d="M640 660c-20-70 60-80 40-150s-90-60-70-140 90-60 80-140-70-80-40-150 40-60 40-100"/>
+    <path d="M1240 120c-60-10-50 60-110 50s-50-70-110-50-40 80-100 60"/>
+  </svg>
+  <div class="confete" aria-hidden="true"></div>
   <div class="hero-texto">
     <h1>O axé de Juarez Falcão na sua festa</h1>
     <p>Cantor de Porto Nacional, Tocantins, na estrada desde 2001. Um show dançante para carnaval, temporada de praia, aniversário de cidade, casa de show e festa particular.</p>
     <div class="acoes">
       <a class="botao grande" data-zap href="https://wa.me/5563992508814" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
-      <a class="texto" href="#musicas">Ouvir as músicas</a>
+      <a class="texto" href="#videos">Ver os vídeos</a>
     </div>
   </div>
   <img class="hero-foto" src="img/juarez-microfone.webp" srcset="img/juarez-microfone-p.webp 760w, img/juarez-microfone.webp 1298w" sizes="(max-width:820px) 100vw, 58vw" width="1298" height="1059" fetchpriority="high" alt="Juarez Falcão de camiseta branca, sorrindo, com o microfone na mão e o punho erguido">
@@ -49,6 +56,38 @@
   <p><strong>Próximo show</strong></p>
   <p>Sábado, 26 de dezembro, às 21h</p>
   <p>Natal Encantado, na orla de Porto Nacional (TO)</p>
+</section>
+
+<section class="videos" id="videos">
+  <div class="videos-texto">
+    <h2>Suba no trio e aperte o play</h2>
+    <p>Veja o Juarez antes de fechar o show.</p>
+  </div>
+  <div class="trio" id="trio">
+    <div class="deck"><img src="img/juarez-microfone-alto.webp" width="800" height="1126" alt="Juarez Falcão em cima do trio elétrico, erguendo o microfone"></div>
+    <div class="corpo">
+      <div class="caixas" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="tela" id="tela"></div>
+      <div class="caixas" aria-hidden="true"><i></i><i></i><i></i></div>
+      <svg class="cabine" viewBox="0 0 170 230" aria-hidden="true">
+        <path class="lata" d="M0 0h84q14 0 20 14l28 82 26 10q12 5 12 18v106H0z"/>
+        <path class="vidro" d="M18 22h62q8 0 11 8l24 66H18z"/>
+        <path class="brilho" d="M34 96 62 22h14L48 96z"/>
+        <path class="faixa" d="M0 132h170v20H0z"/>
+        <circle class="farol" cx="156" cy="176" r="10"/>
+        <path class="maca" d="M18 112h26v7H18z"/>
+      </svg>
+    </div>
+    <div class="chassi" aria-hidden="true"><img src="img/logo.webp" width="640" height="183" alt=""></div>
+    <div class="rodas" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="pista">
+    <!-- Um <li> por vídeo. data-youtube: id do vídeo, ou da lista de reprodução com data-lista. -->
+    <ol class="lista" id="lista" aria-label="Vídeos">
+      <li><a data-youtube="93s8BIZy3yc" href="https://www.youtube.com/watch?v=93s8BIZy3yc" target="_blank" rel="noopener"><b>Coração Cismado</b><span>Vídeo no YouTube</span></a></li>
+    </ol>
+    <a class="texto" href="https://www.youtube.com/channel/UCDtqUOtcHGU36Y_jWbXI8cg" target="_blank" rel="noopener">Ver o canal no YouTube</a>
+  </div>
 </section>
 
 <section class="show" id="show">
@@ -97,10 +136,11 @@
       <li><a href="https://www.suamusica.com.br/juarezfalcao/juarez-falcao-verao-2019" target="_blank" rel="noopener"><b>Verão 2019</b><span>CD com 14 faixas, no Sua Música</span></a></li>
     </ul>
   </div>
-  <img src="img/juarez-microfone-alto.webp" width="800" height="1126" loading="lazy" alt="Juarez Falcão de olhos fechados, erguendo o microfone">
+  <img src="img/juarez-enquadra.webp" width="1100" height="676" loading="lazy" alt="Juarez Falcão sorrindo e fazendo um enquadramento com as mãos">
 </section>
 
 <section class="contratar" id="contratar">
+  <div class="confete" aria-hidden="true"></div>
   <div class="contratar-texto">
     <h2>Conte como é a sua festa</h2>
     <p>Preencha o que já souber. O pedido abre pronto no WhatsApp da produção, e você só confere e envia.</p>
@@ -131,6 +171,13 @@
   </form>
 </section>
 </main>
+
+<nav class="barra" aria-label="Atalhos">
+  <a href="#videos">Vídeos</a>
+  <a href="#show">O show</a>
+  <a href="#agenda">Palcos</a>
+  <a href="#musicas">Músicas</a>
+</nav>
 
 <footer>
   <img src="img/logo.webp" width="640" height="183" loading="lazy" alt="Juarez Falcão">

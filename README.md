@@ -3,12 +3,14 @@
 Site estático, sem build. Abra `index.html` no navegador ou publique a pasta inteira em qualquer hospedagem.
 
 - WhatsApp: troque `5563992508814` em `pagina.js` e nos links de `index.html`.
+- Vídeos: cada vídeo é um `<li>` da lista `#lista` em `index.html`. Copie um item e troque o id em `data-youtube`, o link e o título. O player precisa que o site esteja publicado (não toca abrindo o arquivo direto).
 - Próximo show: edite a faixa `#proximo` em `index.html`. Ela some sozinha depois da data em `data-fim`.
 - Domínio: ao definir, coloque o endereço completo em `og:image` para a imagem aparecer nos compartilhamentos.
 
 ## Fontes dos textos
 
 - Biografia e plays: https://www.palcomp3.com.br/juarezfalcao/
+- Vídeo "Coração Cismado": https://www.youtube.com/watch?v=93s8BIZy3yc
 - Natal Encantado 2026: https://ncnews.com.br/2026/12/22/carreta-furacao-porto-nacional-natal/
 - Festival Porto Verão 2026: https://portonacional.to.gov.br/noticias/5915/abertura-oficial-da-temporada-de-praia-marca-inicio-do-festival-porto-verao-2026-e-prefeito-anuncia-show-de-panda-no-aniversario-de-porto-nacional
 - Porto Folia 2026: https://portalgildabonfim.com.br/porto-folia-2026-anuncia-chiclete-com-banana-vitinho-imperador-e-outros-grandes-shows/
