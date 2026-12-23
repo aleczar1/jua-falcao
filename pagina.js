@@ -86,4 +86,43 @@
     if (isIntersecting) menu.forEach(a => a.classList.toggle('aqui', a.hash === '#' + target.id));
   }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section[id]').forEach(s => vigia.observe(s));
+
+  // Os elementos entram quando aparecem na tela, uma vez só.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const ENTRADAS = [
+      ['.trio'],
+      ['.videos-texto, .show-texto, .agenda > h2, .agenda > p, .historia h2, .musicas h2, .numero, .contratar-texto > :not(img)', '-60px', '0px'],
+      ['.lista li, .agenda li, .musicas li'],
+      ['.ritmos li, dt, dd', '90px', '0px'],
+      ['.show > img, .musicas > img, .contratar-texto > img', '0px', '120px'],
+      ['.historia > img', '-90px', '0px'],
+      ['#pedido', '0px', '80px'],
+    ];
+    const entrada = new IntersectionObserver(vistos => vistos.forEach(({ isIntersecting, target }) => {
+      if (!isIntersecting) return;
+      entrada.unobserve(target);
+      // Na lista que rola para o lado, todas as capas entram juntas.
+      (target.id === 'lista' ? [...target.children] : [target]).forEach(e => e.classList.add('visto'));
+      if (target.classList.contains('numero')) contar(target.querySelector('strong'));
+    }), { rootMargin: '0px 0px -8% 0px' });
+
+    const contar = alvo => {
+      const inicio = performance.now();
+      const passo = agora => {
+        const t = Math.min((agora - inicio) / 1400, 1);
+        alvo.textContent = `${Math.round(130 * (1 - (1 - t) ** 3))} mil`;
+        if (t < 1) requestAnimationFrame(passo);
+      };
+      requestAnimationFrame(passo);
+    };
+
+    ENTRADAS.forEach(([seletor, x, y]) => document.querySelectorAll(seletor).forEach(e => {
+      const irmaos = [...e.parentElement.children].filter(i => i.tagName === e.tagName);
+      e.style.setProperty('--n', e.matches('li') ? irmaos.indexOf(e) % 5 : 0);
+      if (x) { e.style.setProperty('--x', x); e.style.setProperty('--y', y); }
+      e.classList.add('entra');
+      entrada.observe(e.closest('.lista') || e);
+    }));
+    document.documentElement.classList.add('anima');
+  }
 }
