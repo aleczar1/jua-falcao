@@ -63,6 +63,7 @@
     const p = agua.getPointAtLength(t * comprimento);
     const leito = $('leito').getBoundingClientRect();
     const base = curso.getBoundingClientRect();
+    $('barco').style.visibility = 'visible';
     $('barco').style.transform = `translate(${leito.left - base.left + p.x / 200 * leito.width}px,${p.y / 1000 * leito.height}px)`;
   };
   let pedido = false;
@@ -79,6 +80,7 @@
   const pedir = () => { if (!pedido) { pedido = true; requestAnimationFrame(rolar); } };
   addEventListener('scroll', pedir, { passive: true });
   addEventListener('resize', pedir);
+  if (!calmo) document.documentElement.classList.add('anima');
   rolar();
 
   const menu = [...document.querySelectorAll('.menu a')];
@@ -97,6 +99,5 @@
       e.classList.add('entra');
       entrada.observe(e);
     });
-    document.documentElement.classList.add('anima');
   }
 }

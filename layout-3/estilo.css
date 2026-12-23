@@ -25,7 +25,8 @@ a{color:inherit}
 .menu a.aqui{background:var(--gema)}
 .menu .chama{background:var(--ameixa)!important;color:var(--papel)}
 
-.hero{height:175vh;height:175svh;padding:0;overflow:visible}
+.anima .hero{height:175vh;height:175svh}
+.hero{padding:0;overflow:visible}
 .cena{--h:60%;position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:linear-gradient(#ff8f6b,#ffb27d 34%,#ffd9a0 60%)}
 .cena>*{position:absolute}
 .noite{inset:0;opacity:var(--p,0);background:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent 2px),radial-gradient(2px 2px at 28% 9%,#fff,transparent 3px),radial-gradient(1.5px 1.5px at 44% 21%,#fff,transparent 2px),radial-gradient(2px 2px at 61% 7%,#fff,transparent 3px),radial-gradient(1.5px 1.5px at 74% 17%,#fff,transparent 2px),radial-gradient(2px 2px at 91% 11%,#fff,transparent 3px),linear-gradient(#12125a,#a2376b 36%,#ff8355 60%)}
@@ -94,7 +95,7 @@ h1 img{width:100%}
 .leito{position:absolute;left:50%;top:0;width:200px;height:100%;translate:-50% 0;overflow:visible}
 .leito path{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
 .margem{stroke:var(--areia);stroke-width:78}.agua{stroke:var(--rio);stroke-width:54}
-.barco{overflow:visible;position:absolute;left:0;top:0;width:150px;margin:-96px 0 0 -75px;z-index:2}
+.barco{visibility:hidden;overflow:visible;position:absolute;left:0;top:0;width:150px;margin:-96px 0 0 -75px;z-index:2}
 .barco .casco{fill:var(--papaia)}.friso{fill:var(--papel)}.toldo{fill:var(--gema)}.pau{stroke:var(--ameixa);stroke-width:4}
 .curso ol{display:grid;gap:34px;padding:60px 0}
 .curso li{width:calc(50% - 130px);min-height:130px;display:grid;align-content:center}
@@ -159,13 +160,14 @@ button{min-height:44px;padding:0 18px;border:0;border-radius:14px;background:var
   .titulo{translate:none;left:18px;right:18px;top:26px;width:auto}
   .na-areia{left:4vw;width:44vw;bottom:9%}
   .sol img{inset:6% auto auto 22%;width:56%}
-  .titulo p{margin:16px 0;font-size:17px;max-width:30ch;padding:10px 14px}
+  .titulo p{margin:14px 0;font-size:17px;max-width:none;padding:10px 14px}
   .botao{min-height:54px;font-size:18px}
   .sol{--s:min(84vw,46vh);left:55%}
   .rio i{left:55%}.rio i:nth-child(-n+5){width:52vw}
   .controles b{flex:0 0 100%;order:-1}
   .controles button{flex:1;padding:0 8px}
-  .artista{z-index:1;right:-3vw;width:min(104vw,58vh);bottom:13%}
+  /* A foto ocupa só a altura que sobra embaixo do botão. */
+  .artista{z-index:1;right:-3vw;width:min(104vw,(87vh - 28.6vw - 230px)*1.236);width:min(104vw,(87svh - 28.6vw - 230px)*1.236);bottom:13%}
   .frente{height:62%;left:-34vw;bottom:4%}
   .tras{height:52%;right:-26vw;bottom:18%}
   .varal{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 16px}
@@ -189,4 +191,5 @@ button{min-height:44px;padding:0 18px;border:0;border-radius:14px;background:var
   .destino{padding:0}
   textarea{height:200px}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero{height:100vh;height:100svh}*,*::before{animation:none!important}}
+@media(max-width:380px){.menu a{padding:0 6px;font-size:13.5px}.menu .chama{padding:0 9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important}}
