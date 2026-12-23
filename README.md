@@ -45,6 +45,10 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 
 `img/noite-*.webp` saem de `luz-palco/luz.py` (precisa de numpy, scipy e Pillow): `python3 luz-palco/luz.py a` (ou `b`, `c`) gera o fundo em pé, o fundo deitado e a foto do Juarez já com a luz do palco. Cores e foto de cada versão ficam no dicionário `V`.
 
+## Abadás
+
+`img/abada-*.webp` saem de `abada-tecido/abada.py` (numpy, scipy e Pillow). As cores de cada abadá ficam no fim do arquivo. `abada-luz.webp` traz as dobras e vai por cima do texto, para ele parecer estampado.
+
 ## Referências de layout
 
 - https://www.ivetesangalo.com.br: agenda logo no começo, vídeo em destaque e links para ouvir.
