@@ -37,6 +37,13 @@
     $('enviar').href = `https://wa.me/5563992508814?text=${encodeURIComponent(['Olá! Quero um orçamento para o show do Juarez Falcão.', ...linhas].join('\n'))}`;
   };
   postal.addEventListener('input', escrever);
+  // Cada tipo de festa já começa o recado do postal, sem apagar o que a pessoa escreveu.
+  const tipos = [...document.querySelectorAll('#festas a')];
+  tipos.forEach(a => a.addEventListener('click', () => {
+    const r = $('recado');
+    if (!r.value.trim() || tipos.some(t => t.textContent === r.value)) r.value = a.textContent;
+    escrever();
+  }));
   postal.addEventListener('submit', e => { e.preventDefault(); escrever(); $('enviar').click(); });
   escrever();
 
@@ -84,7 +91,7 @@
     const entrada = new IntersectionObserver(l => l.forEach(({ isIntersecting, target }) => {
       if (isIntersecting) { target.classList.add('visto'); entrada.unobserve(target); }
     }), { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('section:not(.hero) > h2, section > p, .varal a, .ritmos li, .proximo, .curso li, .historia > *').forEach(e => {
+    document.querySelectorAll('section:not(.hero) > h2, section > p, .sentado, .varal a, .ritmos li, .proximo, .curso li, .historia > *').forEach(e => {
       const item = e.closest('li');
       if (item) e.style.setProperty('--n', [...item.parentElement.children].indexOf(item) % 4);
       e.classList.add('entra');

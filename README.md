@@ -24,4 +24,14 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 - Carnaval de Palmas 2025: https://conexaoto.com.br/2025/02/21/governo-anuncia-mais-de-20-atracoes-para-festa-de-carnaval-na-praca-dos-girassois
 - Itacajá Verão 2017: https://conexaoto.com.br/2017/07/12/cavalgada-e-show-com-calcinha-preta-sao-atracoes-no-proximo-fim-de-semana-em-itacaja
 
-O til do logo é preto no arquivo original e sumia no fundo escuro; em `img/logo.webp` ele foi clareado.
+## Marca
+
+- Azul-marinho `#000066` e prata cromado, tirados dos logos oficiais.
+- Fundo escuro: `logo.webp` e `jf.webp`. Fundo claro: `logo-azul.webp` e `jf-azul.webp`. `jf-branco.webp` serve de marca-d'água. `logo-branco.webp` teve o til clareado para aparecer em fundo colorido.
+- Fotos `juarez-*.webp`: recortes das fotos de estúdio enviadas.
+
+## Referências de layout
+
+- https://www.ivetesangalo.com.br: agenda logo no começo, vídeo em destaque e links para ouvir.
+- https://www.claudialeitte.com: botão de contratar em cada tipo de show.
+- https://www.bandaeva.com.br: linha do tempo da carreira e redes sociais.

@@ -25,6 +25,12 @@
   atualizar();
 
   // A faixa "Próximo show" some sozinha depois da data em data-fim.
+  // Cada tipo de festa leva ao pedido já com o tipo escolhido.
+  document.querySelectorAll('#festas a').forEach(a => a.addEventListener('click', () => {
+    document.getElementById('tipo').value = a.textContent;
+    form.dispatchEvent(new Event('input'));
+  }));
+
   const proximo = document.getElementById('proximo');
   if (Date.now() > Date.parse(proximo.dataset.fim)) proximo.hidden = true;
 
@@ -52,7 +58,7 @@
     a.href = item.href;
     a.target = '_blank';
     a.rel = 'noopener';
-    a.innerHTML = '<svg viewBox="0 0 96 96" aria-hidden="true"><path fill="#ffc21a" d="M14 0h82L82 96H0z"/><path fill="#141012" d="M36 26v44l36-22z"/></svg><b></b><span>Assistir</span>';
+    a.innerHTML = '<svg viewBox="0 0 96 96" aria-hidden="true"><path fill="#ffc21a" d="M14 0h82L82 96H0z"/><path fill="#08083a" d="M36 26v44l36-22z"/></svg><b></b><span>Assistir</span>';
     const foto = item.querySelector('img').cloneNode();
     foto.loading = 'eager';
     a.prepend(foto);
@@ -94,7 +100,7 @@
       ['.videos-texto, .show-texto, .agenda > h2, .agenda > p, .historia h2, .musicas h2, .numero, .contratar-texto > :not(img)', '-60px', '0px'],
       ['.lista li, .agenda li, .musicas li'],
       ['.ritmos li, dt, dd', '90px', '0px'],
-      ['.show > img, .musicas > img, .contratar-texto > img', '0px', '120px'],
+      ['.show > img:last-child, .musicas > .canta, .agenda .sentado, .contratar-texto > img', '0px', '120px'],
       ['.historia > img', '-90px', '0px'],
       ['#pedido', '0px', '80px'],
     ];

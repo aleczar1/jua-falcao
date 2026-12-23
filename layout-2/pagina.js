@@ -4,7 +4,7 @@
 
   // Público: cabeças e braços erguidos, em três fileiras que pulam fora de compasso.
   const pessoa = (x, y, r, tipo) => {
-    const braco = (lado, alto) => `<path d="M${x + lado * r * 1.5} ${y + r * 3}Q${x + lado * r * 2.4} ${y} ${x + lado * r * 1.7} ${y - alto}" fill="none" stroke="#010609" stroke-width="${r * .7}" stroke-linecap="round"/><circle cx="${x + lado * r * 1.7}" cy="${y - alto - 3}" r="${r * .42}"/>`;
+    const braco = (lado, alto) => `<path d="M${x + lado * r * 1.5} ${y + r * 3}Q${x + lado * r * 2.4} ${y} ${x + lado * r * 1.7} ${y - alto}" fill="none" stroke="#020216" stroke-width="${r * .7}" stroke-linecap="round"/><circle cx="${x + lado * r * 1.7}" cy="${y - alto - 3}" r="${r * .42}"/>`;
     return `<circle cx="${x}" cy="${y}" r="${r}"/><path d="M${x - r * 2} 270v-${270 - y - r * 2.4}q0-${r * 1.4} ${r * 2}-${r * 1.4}t${r * 2} ${r * 1.4}V270z"/>`
       + (tipo % 3 ? braco(1, r * (1.6 + tipo % 4 * .5)) : '') + (tipo % 4 ? braco(-1, r * (1.4 + tipo % 5 * .45)) : '');
   };
@@ -59,7 +59,7 @@
   form.addEventListener('submit', e => { e.preventDefault(); escrever(); $('enviar').click(); });
   escrever();
 
-  if (Date.now() > Date.parse($('proximo').dataset.fim)) $('proximo').hidden = true;
+  if (Date.now() > Date.parse($('proximo').dataset.fim)) $('proximo').hidden = $('ja').hidden = true;
 
   // Movimento ligado à rolagem: nome e foto em profundidade, ritmos correndo para os lados.
   const topo = document.querySelector('.topo');
