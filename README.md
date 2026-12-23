@@ -1,0 +1,17 @@
+# Landing page do show de Juarez Falcão
+
+Site estático, sem build. Abra `index.html` no navegador ou publique a pasta inteira em qualquer hospedagem.
+
+- WhatsApp: troque `5563992508814` em `pagina.js` e nos links de `index.html`.
+- Próximo show: edite a faixa `#proximo` em `index.html`. Ela some sozinha depois da data em `data-fim`.
+- Domínio: ao definir, coloque o endereço completo em `og:image` para a imagem aparecer nos compartilhamentos.
+
+## Fontes dos textos
+
+- Biografia e plays: https://www.palcomp3.com.br/juarezfalcao/
+- Natal Encantado 2026: https://ncnews.com.br/2026/12/22/carreta-furacao-porto-nacional-natal/
+- Festival Porto Verão 2026: https://portonacional.to.gov.br/noticias/5915/abertura-oficial-da-temporada-de-praia-marca-inicio-do-festival-porto-verao-2026-e-prefeito-anuncia-show-de-panda-no-aniversario-de-porto-nacional
+- Porto Folia 2026: https://portalgildabonfim.com.br/porto-folia-2026-anuncia-chiclete-com-banana-vitinho-imperador-e-outros-grandes-shows/
+- Carnaval de Gurupi 2026: https://gurupi.to.gov.br/2026/02/jefferson-moraes-e-bandas-regionais-embalam-folioes-na-segunda-noite-do-carnaval-de-gurupi-2026/
+- Carnaval de Palmas 2025: https://conexaoto.com.br/2025/02/21/governo-anuncia-mais-de-20-atracoes-para-festa-de-carnaval-na-praca-dos-girassois
+- Itacajá Verão 2017: https://conexaoto.com.br/2017/07/12/cavalgada-e-show-com-calcinha-preta-sao-atracoes-no-proximo-fim-de-semana-em-itacaja
