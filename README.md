@@ -15,3 +15,5 @@ Site estático, sem build. Abra `index.html` no navegador ou publique a pasta in
 - Carnaval de Gurupi 2026: https://gurupi.to.gov.br/2026/02/jefferson-moraes-e-bandas-regionais-embalam-folioes-na-segunda-noite-do-carnaval-de-gurupi-2026/
 - Carnaval de Palmas 2025: https://conexaoto.com.br/2025/02/21/governo-anuncia-mais-de-20-atracoes-para-festa-de-carnaval-na-praca-dos-girassois
 - Itacajá Verão 2017: https://conexaoto.com.br/2017/07/12/cavalgada-e-show-com-calcinha-preta-sao-atracoes-no-proximo-fim-de-semana-em-itacaja
+
+O til do logo é preto no arquivo original e sumia no fundo escuro; em `img/logo.webp` ele foi clareado.
